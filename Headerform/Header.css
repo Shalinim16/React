@@ -1,0 +1,19 @@
+.Header{
+    border: 45px solid;
+    color: lavender;
+
+}
+.ulHeader{
+    display:flex;
+    list-style: none;
+    font-family: cursive;
+    font-size: 25px;
+    justify-content: center;
+    gap: 10px;
+    justify-content: space-between;
+    width: auto;
+    color: rgb(117, 144, 144);
+    padding: 10px;
+    height: 30px;   
+
+}
